@@ -6127,6 +6127,8 @@ add list=AS4809v4 address=140.246.0.0/16
 add list=AS4809v4 address=140.249.0.0/16
 add list=AS4809v4 address=140.250.0.0/16
 add list=AS4809v4 address=140.255.0.0/16
+add list=AS4809v4 address=141.229.14.0/23
+add list=AS4809v4 address=141.229.20.0/23
 add list=AS4809v4 address=142.86.0.0/16
 add list=AS4809v4 address=143.64.0.0/16
 add list=AS4809v4 address=144.0.0.0/16
