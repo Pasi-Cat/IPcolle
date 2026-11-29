@@ -2284,7 +2284,6 @@ add list=AS4809v4 address=103.158.0.0/23
 add list=AS4809v4 address=103.158.8.0/23
 add list=AS4809v4 address=103.158.16.0/23
 add list=AS4809v4 address=103.158.74.0/23
-add list=AS4809v4 address=103.158.190.0/23
 add list=AS4809v4 address=103.158.200.0/23
 add list=AS4809v4 address=103.158.224.0/23
 add list=AS4809v4 address=103.159.122.0/23
@@ -2337,7 +2336,6 @@ add list=AS4809v4 address=103.169.216.0/23
 add list=AS4809v4 address=103.170.4.0/23
 add list=AS4809v4 address=103.170.72.0/23
 add list=AS4809v4 address=103.170.134.0/23
-add list=AS4809v4 address=103.170.210.0/23
 add list=AS4809v4 address=103.170.212.0/23
 add list=AS4809v4 address=103.171.32.0/23
 add list=AS4809v4 address=103.171.166.0/23
@@ -3678,6 +3676,7 @@ add list=AS4809v4 address=140.250.0.0/16
 add list=AS4809v4 address=140.255.0.0/16
 add list=AS4809v4 address=141.229.14.0/23
 add list=AS4809v4 address=141.229.20.0/23
+add list=AS4809v4 address=141.229.84.0/23
 add list=AS4809v4 address=142.86.0.0/16
 add list=AS4809v4 address=143.64.0.0/16
 add list=AS4809v4 address=144.0.0.0/16
