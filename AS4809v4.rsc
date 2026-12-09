@@ -884,6 +884,9 @@ add list=AS4809v4 address=61.14.60.0/24
 add list=AS4809v4 address=61.14.212.0/22
 add list=AS4809v4 address=61.14.216.0/21
 add list=AS4809v4 address=61.14.240.0/21
+add list=AS4809v4 address=61.15.192.0/24
+add list=AS4809v4 address=61.15.194.0/23
+add list=AS4809v4 address=61.15.197.0/24
 add list=AS4809v4 address=61.28.0.0/17
 add list=AS4809v4 address=61.28.195.0/24
 add list=AS4809v4 address=61.28.196.0/24
